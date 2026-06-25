@@ -1,0 +1,17 @@
+.
+├── arborescence.txt
+├── assets
+│   ├── css
+│   │   └── style.css
+│   ├── images
+│   │   ├── banner.png
+│   │   └── logo.png
+│   └── js
+│       └── script.js
+├── fichiers.txt
+├── index.html
+└── pages
+    ├── about.html
+    └── contact.html
+
+6 directories, 9 files
